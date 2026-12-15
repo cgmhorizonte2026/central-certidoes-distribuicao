@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "protocol": 1,
-  "version": "2.9.5.13",
-  "sha": "315476b7e888555fe26ce9edd26646f86785d2de",
-  "size": 502487,
-  "sha256": "28deb0926e78bf36033ce354893e277326fbc18d8a8428eac187bc3caf4b8286",
-  "url": "https://github.com/cgmhorizonte2026/central-certidoes-distribuicao/releases/download/v2.9.5.13/central-certidoes-2.9.5.13.zip"
+  "version": "2.9.5.14",
+  "sha": "bd98a7045e57a5e238ac7fdc5af6f879b044550f",
+  "size": 507460,
+  "sha256": "588dcd60317df402b0394b5aa261b2c6abf42e9e19150a27b7304bd4b6d14e72",
+  "url": "https://github.com/cgmhorizonte2026/central-certidoes-distribuicao/releases/download/v2.9.5.14/central-certidoes-2.9.5.14.zip"
 }
