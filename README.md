@@ -1,4 +1,4 @@
-# Central de Certidões Horizonte 2.9.5.14
+# Central de Certidões Horizonte 2.9.5.15
 
 Programa local para Windows, com Node.js/npm e Google Chrome.
 
@@ -18,6 +18,10 @@ Logs: .runtime/desktop/update.log e server.log. Não compartilhe server.json, qu
 Downloads: https://github.com/cgmhorizonte2026/central-certidoes-distribuicao/releases/latest
 
 ## Histórico de versões
+
+### 2.9.5.15 — 15/12/2026
+
+**Abrir todas as certidões válidas** inclui ao final o comprovante do Simples Nacional/SIMEI consultado no mês atual, inclusive para empresas não optantes. A data de anexação não renova a validade. A emissão do Simples continua individual.
 
 ### 2.9.5.14 — 15/12/2026
 
